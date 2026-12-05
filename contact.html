@@ -15,7 +15,6 @@
             color: #f1f5f9;
             overflow-x: hidden;
         }
-        /* هدر ساده */
         .contact-header {
             padding: 20px 40px;
             display: flex;
@@ -48,8 +47,6 @@
             color: #fff;
             border-color: #f97316;
         }
-
-        /* کانتینر اصلی */
         .contact-wrapper {
             max-width: 1100px;
             margin: 50px auto;
@@ -63,8 +60,6 @@
             from { opacity: 0; transform: translateY(40px); }
             to { opacity: 1; transform: translateY(0); }
         }
-
-        /* ستون اطلاعات */
         .contact-info h1 {
             font-size: 38px;
             font-weight: 800;
@@ -109,8 +104,6 @@
         }
         .info-item .text h4 { font-size: 15px; margin-bottom: 4px; }
         .info-item .text span { font-size: 13px; color: #94a3b8; direction: ltr; display: inline-block; }
-
-        /* فرم */
         .contact-form-box {
             background: rgba(255,255,255,0.05);
             border: 1px solid rgba(255,255,255,0.1);
@@ -151,7 +144,6 @@
         }
         .form-group textarea { resize: vertical; min-height: 120px; }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-
         .submit-btn {
             width: 100%;
             padding: 15px;
@@ -171,8 +163,6 @@
             box-shadow: 0 10px 25px rgba(249, 115, 22, 0.4);
         }
         .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-
-        /* دکمه واتساپ */
         .wa-btn {
             display: flex;
             align-items: center;
@@ -196,8 +186,6 @@
             background: rgba(37, 211, 102, 0.2);
             transform: translateY(-2px);
         }
-
-        /* Toast */
         .toast {
             position: fixed;
             bottom: 30px;
@@ -214,7 +202,6 @@
             font-size: 14px;
         }
         .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
-
         @media (max-width: 860px) {
             .contact-wrapper { grid-template-columns: 1fr; margin: 30px auto; }
             .contact-info h1 { font-size: 28px; }
@@ -232,7 +219,6 @@
     </header>
 
     <main class="contact-wrapper">
-        <!-- اطلاعات تماس -->
         <section class="contact-info">
             <h1>با ما در تماس باشید</h1>
             <p class="desc">کارشناسان ابزار آریس آماده پاسخگویی به سوالات شما درباره محصولات، سفارشات و مشاوره تخصصی هستند. از هر راهی که راحت‌ترید با ما در ارتباط باشید.</p>
@@ -267,15 +253,8 @@
             </div>
         </section>
 
-        <!-- فرم تماس -->
         <section class="contact-form-box">
             <h2>فرم تماس مستقیم</h2>
-            <!-- 
-              برای فعال‌سازی ارسال واقعی ایمیل:
-              1. برو به https://formspree.io و ثبت‌نام کن (رایگان)
-              2. یک فرم جدید بساز و آیدی فرم (مثل xbjkqwer) رو کپی کن
-              3. در action زیر، آیدی خودت رو جایگزین کن
-            -->
             <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
                 <div class="form-row">
                     <div class="form-group">
@@ -322,7 +301,6 @@
         }
 
         form.addEventListener('submit', async (e) => {
-            // اگه هنوز آیدی فرمspree رو نذاشتی، جلوی ارسال به سرور رو بگیر
             if (form.action.includes('YOUR_FORM_ID')) {
                 e.preventDefault();
                 showToast('⚠️ ابتدا آیدی Formspree را در کد تنظیم کنید.');
